@@ -32,8 +32,8 @@
     "migrate": "tsx src/runner.ts"
   },
   "devDependencies": {
-    "@types/pg": "^8.10.9",
-    "tsx": "^4.7.0",
+    "@types/pg": "^8.20.0",
+    "tsx": "^4.22.3",
     "typescript": "^5.3.3"
   },
   "peerDependencies": {
