@@ -36,20 +36,20 @@
     "clean": "rm -rf dist node_modules"
   },
   "dependencies": {
-    "@opentelemetry/api": "^1.9.0",
+    "@opentelemetry/api": "^1.9.1",
     "@outboxy/dialect-core": "workspace:*",
     "@outboxy/schema": "workspace:*",
-    "zod": "^4.2.1"
+    "zod": "^4.4.3"
   },
   "devDependencies": {
     "@outboxy/dialect-postgres": "workspace:*",
     "@outboxy/testing-utils": "workspace:*",
-    "@types/pg": "^8.10.9",
-    "mysql2": "^3.9.0",
-    "pg": "^8.11.3",
-    "postgres": "^3.4.0",
+    "@types/pg": "^8.20.0",
+    "mysql2": "^3.22.3",
+    "pg": "^8.21.0",
+    "postgres": "^3.4.9",
     "typescript": "^5.3.3",
-    "vitest": "^4.0.0"
+    "vitest": "^4.1.7"
   },
   "keywords": [
     "outbox",
@@ -71,8 +71,8 @@
   },
   "peerDependencies": {
     "pg": "^8.11.0",
-    "mysql2": "^3.9.0",
-    "postgres": "^3.4.0"
+    "mysql2": "^3.22.3",
+    "postgres": "^3.4.9"
   },
   "peerDependenciesMeta": {
     "pg": {
