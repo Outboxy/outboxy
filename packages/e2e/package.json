@@ -28,11 +28,11 @@
     "@outboxy/sdk": "workspace:*",
     "@outboxy/testing-utils": "workspace:*",
     "@outboxy/worker": "workspace:*",
-    "@types/node": "^25.5.0",
-    "fastify": "^5.8.1",
+    "@types/node": "^25.9.1",
+    "fastify": "^5.8.5",
     "kafkajs": "^2.2.4",
-    "pg": "^8.11.3",
+    "pg": "^8.21.0",
     "typescript": "^5.3.3",
-    "vitest": "^4.0.0"
+    "vitest": "^4.1.7"
   }
 }
