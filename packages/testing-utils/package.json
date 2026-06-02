@@ -33,9 +33,9 @@
     "@types/pg": "^8.10.9",
     "testcontainers": "^11.11.0",
     "typescript": "^5.3.3",
-    "vitest": "^4.0.0"
+    "vitest": "^4.1.0"
   },
   "peerDependencies": {
-    "vitest": "^4.0.0"
+    "vitest": "^4.1.0"
   }
 }
